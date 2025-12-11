@@ -60,5 +60,17 @@ Teachers explaining disk scheduling concepts
 Anyone curious about how these algorithms perform in action
 
 🔖 Tags
-#DiskScheduling #OperatingSystems #ComputerScience #WebDevelopment
-#EdTech #VisualizationTool #LearningTools #Simulation #FCFS #SSTF #SCAN #CSCAN #LOOK #CLOOK
+#DiskScheduling
+#OperatingSystems
+#ComputerScience
+#WebDevelopment
+#EdTech
+#VisualizationTool
+#LearningTools
+#Simulation 
+#FCFS
+#SSTF
+#SCAN
+#CSCAN 
+#LOOK
+#CLOOK
